@@ -13,6 +13,7 @@ Bengaluru). Keep each post original, locally useful, and tied to a service page.
 
 
 ## Done (most recent first)
+- 2026-11-29 [Children] Homeopathic Approaches to Managing Monsoon-Triggered Restless Leg Syndrome in Kids During Bengaluru's Cool Transition.  -> homeopathy-for-restless-leg-syndrome-in-kids-varthur.html
 - 2026-11-29 [Allergies] Homeopathy for Exercise-Induced Asthma in Bengaluru's Cool Transition: Natural Relief Strategies for Active Individuals  -> homeopathy-for-exercise-induced-asthma-in-varthur.html
 - 2026-11-28 [Children] Homeopathic Approaches to Tonsillitis in Kids with Enlarged Adenoids During Bengaluru's Northeast Monsoon Transition  -> homeopathy-for-tonsillitis-in-kids-varthur.html
 - 2026-11-27 [Children] Homeopathic Approaches to Soothing Monsoon-Triggered Coughs in Kids with Sensitive Airways and Recurring Respiratory Issues in Bengaluru.  -> homeopathy-for-kids-cough-in-varthur.html
