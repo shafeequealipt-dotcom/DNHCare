@@ -13,6 +13,7 @@ Bengaluru). Keep each post original, locally useful, and tied to a service page.
 
 
 ## Done (most recent first)
+- 2026-11-30 [Children] Homeopathic Approaches to Managing Monsoon-Triggered Night Terrors in Kids During Bengaluru's Cool Transition.  -> monsoon-night-terrors-in-children-homeopathy-varthur.html
 - 2026-11-30 [Children] Tonsillitis and adenoid issues in kids: can homeopathy help reduce the need for antibiotics and surgery in Bengaluru's northeast monsoon season?  -> homeopathy-for-tonsillitis-in-children-varthur.html
 - 2026-11-30 [Skin] Homeopathic Approaches to Managing Chapped Lips and Dry Mouth Sores Triggered by Festival Smoke and Poor Air Quality in Bengaluru's Northeast Monsoon Transition  -> homeopathy-for-chapped-lips-varthur.html
 - 2026-11-29 [Children] Homeopathic Approaches to Managing Monsoon-Triggered Restless Leg Syndrome in Kids During Bengaluru's Cool Transition.  -> homeopathy-for-restless-leg-syndrome-in-kids-varthur.html
