@@ -13,6 +13,7 @@ Bengaluru). Keep each post original, locally useful, and tied to a service page.
 
 
 ## Done (most recent first)
+- 2026-12-02 [Skin] Homeopathic approaches to managing eczema herpeticum, a rare but serious complication of atopic dermatitis, in Bengaluru's cool and dry mornings.  -> eczema-herpeticum-homeopathy-varthur.html
 - 2026-12-02 [Allergies] Managing asthma during Bengaluru's misty mornings: homeopathic approaches to coping with cool, dry air.  -> allergies-asthma-homeopathy-varthur.html
 - 2026-12-02 [Children] Homeopathic Approaches to Managing Frequent Cold and Fever in Kids During Bengaluru's Cool Mornings: Identifying and Addressing Underlying Triggers for Long-Term Relief.  -> frequent-cold-and-fever-in-kids-homeopathy.html
 - 2026-12-02 [Skin] Dandruff and hair fall: how cool mornings affect scalp health in Bengaluru.  -> dandruff-treatment-varthur.html
