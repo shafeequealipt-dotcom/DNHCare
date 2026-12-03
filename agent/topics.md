@@ -13,6 +13,7 @@ Bengaluru). Keep each post original, locally useful, and tied to a service page.
 
 
 ## Done (most recent first)
+- 2026-12-03 [Skin] Homeopathic Approaches to Managing Hair Loss Triggered by Bengaluru's Cool and Dry Mornings: The Role of Nutrition and Scalp Health in Hair Fall Prevention.  -> hair-loss-treatment-varthur.html
 - 2026-12-02 [Skin] Homeopathic approaches to managing eczema herpeticum, a rare but serious complication of atopic dermatitis, in Bengaluru's cool and dry mornings.  -> eczema-herpeticum-homeopathy-varthur.html
 - 2026-12-02 [Allergies] Managing asthma during Bengaluru's misty mornings: homeopathic approaches to coping with cool, dry air.  -> allergies-asthma-homeopathy-varthur.html
 - 2026-12-02 [Children] Homeopathic Approaches to Managing Frequent Cold and Fever in Kids During Bengaluru's Cool Mornings: Identifying and Addressing Underlying Triggers for Long-Term Relief.  -> frequent-cold-and-fever-in-kids-homeopathy.html
