@@ -13,6 +13,7 @@ Bengaluru). Keep each post original, locally useful, and tied to a service page.
 
 
 ## Done (most recent first)
+- 2026-12-09 [Skin] Homeopathic Approaches to Hair Fall from Prolonged Use of Hair Serums and Styling Products in Bengaluru's Cool and Dry Mornings  -> hair-fall-from-hair-serums-varthur.html
 - 2026-12-09 [Skin] Homeopathic approaches to reducing acne caused by holiday makeup and skincare product buildup in Bengaluru's cool mornings.  -> healing-acne-in-varthur-with-homeopathy.html
 - 2026-12-08 [Allergies] Managing asthma during Bengaluru's cool mornings: homeopathic approaches to coping with dry air and cold triggers.  -> asthma-homeopathy-treatment-varthur.html
 - 2026-12-08 [Skin] Dry skin on hands from frequent handwashing during cold season: homeopathic remedies for relief  -> frequent-handwashing-relief-varthur.html
