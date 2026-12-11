@@ -13,6 +13,7 @@ Bengaluru). Keep each post original, locally useful, and tied to a service page.
 
 
 ## Done (most recent first)
+- 2026-12-11 [Allergies] Eye Complaints in Cool Weather: Homeopathic Approaches to Styes and Chalazion in Bengaluru's Misty Mornings  -> homeopathy-for-styes-and-chalazion-in-varthur.html
 - 2026-12-11 [Allergies] Lung Diseases: what helps in December  -> allergy-lung-diseases-varthur.html
 - 2026-12-10 [Skin] Ringworm in children: how homeopathy treats the fungal infection common in Bengaluru's cool and dry mornings.  -> ringworm-in-children-homeopathy-treatment-varthur.html
 - 2026-12-09 [Skin] Dandruff and Cool Mornings: How Homeopathy Can Help Soothe an Itchy Scalp in Bengaluru's Dry Winter Air  -> dandruff-treatment-in-varthur.html
