@@ -13,6 +13,7 @@ Bengaluru). Keep each post original, locally useful, and tied to a service page.
 
 
 ## Done (most recent first)
+- 2026-12-15 [Women] PCOS and Winter Weight Gain: How Homeopathy Can Help Manage Cravings and Hormonal Balance in Bengaluru's Cool Mornings  -> pcos-homeopathy-varthur.html
 - 2026-12-14 [Allergies] Homeopathy for Cold-Induced Allergic Rhinitis in Bengaluru's Cool Mornings  -> allergic-rhinitis-homeopathy-treatment-varthur.html
 - 2026-12-13 [Migraine] Vertigo and Morning Dizziness: How Homeopathy Can Help Bengaluru Residents Navigate the Cool, Dry Mornings  -> migraine-homeopathy-varthur.html
 - 2026-12-12 [Skin] Corns and Calluses in Bengaluru's Cool Mornings: Homeopathic Approaches to Foot Care and Pain Relief  -> corns-and-calluses-homeopathy-varthur.html
