@@ -13,6 +13,7 @@ Bengaluru). Keep each post original, locally useful, and tied to a service page.
 
 
 ## Done (most recent first)
+- 2026-12-17 [Women] Homeopathic approaches to managing polycystic ovary syndrome (PCOS) and infertility during Bengaluru's cool and dry mornings.  -> homeopathic-approach-to-pcos-in-varthur.html
 - 2026-12-16 [Women] Homeopathic Approaches to Managing Vaginal Dryness and Painful Intercourse During Bengaluru's Cool and Dry Mornings  -> vaginal-dryness-homeopathy-varthur.html
 - 2026-12-15 [Skin] Hair Loss from Holiday Hair Styling: Homeopathic Tips for Gentler Hair Care in Bengaluru's Cool Mornings  -> hair-loss-from-holiday-hair-styling-homeopathic-tips.html
 - 2026-12-15 [Skin] Eczema and dry air: how homeopathy helps repair the skin's natural barrier in Bengaluru's cool mornings  -> homeopathy-for-eczema-in-varthur.html
