@@ -13,6 +13,7 @@ Bengaluru). Keep each post original, locally useful, and tied to a service page.
 
 
 ## Done (most recent first)
+- 2026-12-19 [Skin] Hair Loss from Over-Conditioning: How Homeopathy Can Help Repair and Restore Hair Health in Bengaluru's Dry Mornings  -> hair-loss-from-over-conditioning-varthur.html
 - 2026-12-17 [Women] Thyroid imbalance and dry skin: a homeopathic perspective on managing hormonal fluctuations during Bengaluru's cool and dry mornings.  -> thyroid-imbalance-dry-skin-homeopathy-varthur.html
 - 2026-12-17 [Women] Fibroids and heavy flow: how homeopathy can help during Bengaluru's cool and dry mornings.  -> fibroids-heavy-flow-homeopathy-varthur.html
 - 2026-12-17 [Women] Homeopathic approaches to managing polycystic ovary syndrome (PCOS) and infertility during Bengaluru's cool and dry mornings.  -> homeopathic-approach-to-pcos-in-varthur.html
