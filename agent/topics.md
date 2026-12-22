@@ -13,6 +13,7 @@ Bengaluru). Keep each post original, locally useful, and tied to a service page.
 
 
 ## Done (most recent first)
+- 2026-12-22 [Children] Homeopathic Approaches to Managing Cold-Induced Coughs in Kids with Asthma During Bengaluru's Cool Mornings  -> homeopathy-for-asthmatic-cough-in-children-varthur.html
 - 2026-12-22 [Skin] Hair Loss from Cool Morning Styling: Homeopathic Tips for Gentler Hair Care in Bengaluru's Dry Weather  -> hair-loss-from-styling-homeopathy-tips.html
 - 2026-12-21 [Skin] Homeopathic Approaches to Managing Hair Loss from Winter Holiday Travel and Changes in Water Quality in Bengaluru's Cool Mornings  -> hair-loss-homeopathy-treatment-varthur.html
 - 2026-12-20 [Skin] Dry skin and chapped hands from frequent handwashing with harsh soaps during Bengaluru's cool and dry mornings.  -> dry-skin-treatment-varthur.html
