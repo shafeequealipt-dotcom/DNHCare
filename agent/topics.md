@@ -13,6 +13,7 @@ Bengaluru). Keep each post original, locally useful, and tied to a service page.
 
 
 ## Done (most recent first)
+- 2026-12-29 [Allergies] Managing asthma during Bengaluru's cool mornings: homeopathic approaches to coping with dry air and cold triggers in children.  -> allergies-asthma-in-children-varthur.html
 - 2026-12-28 [Allergies] Relieving Congestion from Sinusitis and Nasal Polyps in Bengaluru's Cool Mornings with Homeopathy  -> homeopathy-for-sinusitis-varthur.html
 - 2026-12-27 [Skin] Dry skin and acne from holiday sugar cravings: a homeopathic approach to balancing skin and digestion in Bengaluru's cool mornings.  -> homeopathy-for-dry-skin-and-acne-in-varthur.html
 - 2026-12-26 [Skin] Hair Fall and Dry Scalp in Bengaluru's Cool Mornings: Homeopathic Approaches to Nourishing and Moisturizing the Scalp for Healthy Hair Growth.  -> hair-fall-and-dry-scalp-in-varthur.html
