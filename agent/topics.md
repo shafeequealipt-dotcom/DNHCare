@@ -13,6 +13,7 @@ Bengaluru). Keep each post original, locally useful, and tied to a service page.
 
 
 ## Done (most recent first)
+- 2026-12-31 [Skin] Homeopathic Approaches to Managing Hair Loss from Dry Combing in Bengaluru's Cool Mornings  -> hair-loss-from-dry-combing-homeopathy-varthur.html
 - 2026-12-31 [Allergies] Stye and Chalazion Relief in Bengaluru's Cool Mornings: Homeopathic Approaches to Eye Complaints  -> allergy-relief-stye-chalazion-treatment-varthur.html
 - 2026-12-31 [Children] Homeopathic Approaches to Managing Cold-Induced Bedtime Fears and Nighttime Waking in Kids During Bengaluru's Cool Mornings  -> homeopathy-for-childrens-bedtime-fears-in-varthur.html
 - 2026-12-30 [Skin] Hair Fall from Cool Morning Combing: Homeopathic Tips for Gentler Hair Care in Bengaluru's Dry Weather  -> hair-fall-from-morning-combing-varthur.html
