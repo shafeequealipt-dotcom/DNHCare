@@ -13,6 +13,7 @@ Bengaluru). Keep each post original, locally useful, and tied to a service page.
 
 
 ## Done (most recent first)
+- 2026-12-31 [Children] Homeopathic Approaches to Managing Cold-Induced Bedtime Fears and Nighttime Waking in Kids During Bengaluru's Cool Mornings  -> homeopathy-for-childrens-bedtime-fears-in-varthur.html
 - 2026-12-30 [Skin] Hair Fall from Cool Morning Combing: Homeopathic Tips for Gentler Hair Care in Bengaluru's Dry Weather  -> hair-fall-from-morning-combing-varthur.html
 - 2026-12-30 [Children] Tonsillitis and adenoid issues in kids: how homeopathy can help reduce the need for surgery during Bengaluru's cool and dry mornings.  -> tonsillitis-treatment-in-varthur.html
 - 2026-12-29 [Allergies] Managing asthma during Bengaluru's cool mornings: homeopathic approaches to coping with dry air and cold triggers in children.  -> allergies-asthma-in-children-varthur.html
