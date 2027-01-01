@@ -13,6 +13,7 @@ Bengaluru). Keep each post original, locally useful, and tied to a service page.
 
 
 ## Done (most recent first)
+- 2027-01-01 [Allergies] Asthma and joint stiffness: how homeopathy can help manage overlapping symptoms in Bengaluru's cool mornings.  -> asthma-and-joint-stiffness-homeopathy-varthur.html
 - 2027-01-01 [Allergies] Relieving Sinus Congestion with Homeopathy in Bengaluru's Cool Mornings: A Focus on Sinusitis and Nasal Polyp Symptoms  -> allergy-relief-in-varthur-homeopathy-for-sinus-congestion.html
 - 2026-12-31 [Skin] Homeopathic Approaches to Managing Hair Loss from Dry Combing in Bengaluru's Cool Mornings  -> hair-loss-from-dry-combing-homeopathy-varthur.html
 - 2026-12-31 [Allergies] Stye and Chalazion Relief in Bengaluru's Cool Mornings: Homeopathic Approaches to Eye Complaints  -> allergy-relief-stye-chalazion-treatment-varthur.html
